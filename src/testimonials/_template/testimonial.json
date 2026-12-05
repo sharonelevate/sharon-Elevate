@@ -1,0 +1,15 @@
+{
+  "name": "Client full name",
+  "business": "Business name",
+  "role": "Client role",
+  "image": "photo.jpg",
+  "imageType": "photo",
+  "text": "The client's own words, exactly as they wrote them.",
+  "rating": null,
+  "service": "Service received",
+  "permissionToPublish": false,
+  "permissionRecord": "e.g. 'Email from client, 12 Jan 2027, agreeing to publication'",
+  "featured": false,
+  "placeholder": false,
+  "date": "2027-01"
+}

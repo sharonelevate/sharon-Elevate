@@ -1,0 +1,43 @@
+<!--
+url: /testimonials/
+title: Client Testimonials | Sharon Elevate
+description: Read feedback from businesses that have worked with Sharon Elevate, or share your own experience of working with us.
+-->
+<section class="page-hero"><div class="wrap">
+<p class="eyebrow">Testimonials</p>
+<h1>What our clients <span class="grad">say.</span></h1>
+<p class="lead">Only feedback that clients have given us permission to publish appears here.</p>
+</div></section>
+<section class="section"><div class="wrap">
+{{> testimonial_notice}}
+{{> testimonials_grid}}
+</div></section>
+<section class="section alt" id="share"><div class="wrap contact-grid">
+<div class="reveal">
+<p class="eyebrow">Worked with us?</p>
+<h2>Share your experience.</h2>
+<p class="lead">Your feedback helps us improve and helps other businesses decide. It takes about two minutes.</p>
+<p>Your message is sent to our team for review. We only publish it if you tick the permission box, and we may contact you to confirm. If you would like to include a photo or business logo, email it to us after submitting.</p>
+</div>
+<div class="reveal">
+<form id="feedback" class="form" novalidate>
+<div class="row2">
+<div class="field"><label for="f-name">Full Name <span class="req">*</span></label><input id="f-name" name="name" autocomplete="name"><p class="err" role="alert"></p></div>
+<div class="field"><label for="f-business">Business Name</label><input id="f-business" name="business" autocomplete="organization"></div>
+</div>
+<div class="row2">
+<div class="field"><label for="f-role">Your Role</label><input id="f-role" name="role" autocomplete="organization-title"></div>
+<div class="field"><label for="f-service">Service Received</label><select id="f-service" name="service"><option value="">Select a service</option>{{> service_options}}</select></div>
+</div>
+<fieldset class="field rate"><legend>Rating <span class="muted">(optional)</span></legend>
+<label><input type="radio" name="rating" value="" checked> No rating</label>
+<label><input type="radio" name="rating" value="5"> 5</label><label><input type="radio" name="rating" value="4"> 4</label><label><input type="radio" name="rating" value="3"> 3</label><label><input type="radio" name="rating" value="2"> 2</label><label><input type="radio" name="rating" value="1"> 1</label>
+</fieldset>
+<div class="field"><label for="f-text">Your Feedback <span class="req">*</span></label><textarea id="f-text" name="testimonial" placeholder="What was it like working with Sharon Elevate?"></textarea><p class="err" role="alert"></p></div>
+<div class="field check"><label><input type="checkbox" name="permission" value="yes"> <span>I give Sharon Elevate permission to publish my feedback, with my name and business, on its website and marketing. <span class="req">*</span></span></label><p class="err" role="alert"></p></div>
+<input class="hp" type="text" name="company_site" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="status" role="status" aria-live="polite"></div>
+<div><button class="btn btn-primary" type="submit">Send feedback</button></div>
+</form>
+</div>
+</div></section>

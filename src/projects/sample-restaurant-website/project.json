@@ -1,0 +1,26 @@
+{
+  "name": "Sample Brand A",
+  "industry": "Hospitality",
+  "category": "Website Design",
+  "description": "Placeholder project. A reservation-focused website concept for a restaurant. Replace this text with a short description of the real project: the client's need and what you built.",
+  "services": [
+    "Website design",
+    "Responsive development"
+  ],
+  "image": "",
+  "gallery": [],
+  "url": "",
+  "status": "completed",
+  "featured": true,
+  "placeholder": true,
+  "draft": false,
+  "date": "2026-12",
+  "objectives": [
+    "Replace this text with the real project objectives."
+  ],
+  "technologies": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ]
+}

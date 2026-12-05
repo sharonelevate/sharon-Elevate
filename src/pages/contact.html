@@ -1,0 +1,36 @@
+<!--
+url: /contact/
+title: Contact Sharon Elevate | Start a Project
+description: Contact Sharon Elevate to discuss website design, development, SEO, e-commerce or digital strategy. Tell us about your project.
+-->
+<section class="page-hero"><div class="wrap">
+<p class="eyebrow">Contact Us</p>
+<h1>Let's build something <span class="grad">exceptional.</span></h1>
+<p class="lead">Tell us about your project. The more you share, the more useful our reply will be.</p>
+</div></section>
+<section class="section"><div class="wrap contact-grid">
+<div id="form" class="reveal">
+<form id="inquiry" class="form" novalidate>
+<div class="row2">
+<div class="field"><label for="name">Full Name <span class="req">*</span></label><input id="name" name="name" autocomplete="name" required><p class="err" role="alert"></p></div>
+<div class="field"><label for="email">Email Address <span class="req">*</span></label><input id="email" name="email" type="email" autocomplete="email" required><p class="err" role="alert"></p></div>
+</div>
+<div class="row2">
+<div class="field"><label for="business">Business Name</label><input id="business" name="business" autocomplete="organization"></div>
+<div class="field"><label for="service">Service Required <span class="req">*</span></label><select id="service" name="service" required><option value="">Select a service</option>{{> service_options}}</select><p class="err" role="alert"></p></div>
+</div>
+<div class="field"><label for="budget">Estimated Budget</label><select id="budget" name="budget"><option value="">Prefer not to say</option><option>Under $300</option><option>$300–$800</option><option>$800–$1,500</option><option>$1,500–$3,000</option><option>$3,000+</option></select></div>
+<div class="field"><label for="message">Project Description <span class="req">*</span></label><textarea id="message" name="message" required placeholder="What are you building, and what would success look like?"></textarea><p class="err" role="alert"></p></div>
+<input class="hp" type="text" name="company_site" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div id="form-status" class="status" role="status" aria-live="polite"></div>
+<div><button class="btn btn-primary" type="submit">Send enquiry</button></div>
+</form>
+</div>
+<aside id="details" class="reveal">
+<div class="aside-card"><h2>Reach us directly</h2><ul>
+<li>{{> icon_mail}}<a href="mailto:{{> email}}" data-email>{{> email}}</a></li>
+<li>{{> icon_clock}}<span>{{> response}}</span></li></ul>
+<a class="btn wa" href="#form" data-whatsapp>Chat on WhatsApp</a></div>
+<div class="aside-card"><h2>Follow us</h2><ul class="inline">{{> socials}}</ul></div>
+</aside>
+</div></section>

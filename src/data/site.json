@@ -1,0 +1,26 @@
+{
+  "name": "Sharon Elevate",
+  "url": "https://sharonelevate.example",
+  "tagline": "Digital Experiences. Elevated.",
+  "statement": "We Build. We Elevate. We Transform.",
+  "description": "Sharon Elevate is an international digital agency for website design and development, AI-powered digital solutions, SEO, e-commerce and branding.",
+  "contact": {
+    "email": "hello@your-domain.com",
+    "whatsapp": "",
+    "response": "We aim to reply within [EDIT: e.g. 1–2 business days]."
+  },
+  "socials": [
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/" },
+    { "label": "Instagram", "url": "https://www.instagram.com/" },
+    { "label": "X", "url": "https://x.com/" },
+    { "label": "Facebook", "url": "https://www.facebook.com/" }
+  ],
+  "nav": [
+    { "label": "Home", "href": "/" },
+    { "label": "About", "href": "/about/" },
+    { "label": "Services", "href": "/services/" },
+    { "label": "Portfolio", "href": "/portfolio/" },
+    { "label": "Insights", "href": "/insights/" },
+    { "label": "Contact", "href": "/contact/" }
+  ]
+}

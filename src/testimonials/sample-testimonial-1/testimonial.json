@@ -1,0 +1,15 @@
+{
+  "name": "Client name",
+  "business": "Business name",
+  "role": "Client role",
+  "image": "",
+  "imageType": "photo",
+  "text": "Placeholder testimonial. Replace this with genuine feedback from a client who has given permission to publish it.",
+  "rating": null,
+  "service": "Website Design & Development",
+  "permissionToPublish": true,
+  "permissionRecord": "",
+  "featured": true,
+  "placeholder": true,
+  "date": "2026-12"
+}

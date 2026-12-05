@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "what-a-business-website-should-do",
+    "title": "What a business website should actually do",
+    "category": "Websites",
+    "date": "2026-12-01",
+    "excerpt": "Before colours and layouts, a website has a few jobs. Here's how to check yours is doing them.",
+    "sample": true,
+    "body": [
+      "A website has a small number of jobs: tell people what you do, show that you can be trusted, and make it easy to take the next step. Most redesigns that disappoint skipped one of these.",
+      "Start with the first screen. Someone arriving cold should understand within a few seconds what the business offers and who it is for. If your headline needs a paragraph of explanation, it isn't doing its job yet.",
+      "Then look at the path to action. Whether the goal is an enquiry, a booking or a purchase, there should be one obvious next step on every page, not five competing ones.",
+      "Finally, check it on a phone. Many visitors will never see your desktop layout, so mobile is not a secondary version of the site, it is the site."
+    ]
+  },
+  {
+    "slug": "where-ai-helps-in-web-projects",
+    "title": "Where AI genuinely helps in a web project",
+    "category": "AI",
+    "date": "2026-11-24",
+    "excerpt": "AI is useful in specific places. Knowing where saves time without lowering the quality bar.",
+    "sample": true,
+    "body": [
+      "AI tools are good at speeding up early stages: drafting structures, exploring layout options and producing a first prototype to react to. That shortens the distance between an idea and something you can discuss.",
+      "They are less reliable at judgement. Deciding what a page should say, what matters to your customers and what feels right for your brand still takes people who understand the business.",
+      "A sensible workflow uses AI to move faster on the groundwork, then applies human review and craft before anything reaches your customers."
+    ]
+  },
+  {
+    "slug": "local-seo-first-steps",
+    "title": "Local SEO: the first steps worth taking",
+    "category": "SEO",
+    "date": "2026-11-17",
+    "excerpt": "A short checklist for businesses that serve customers in a particular area.",
+    "sample": true,
+    "body": [
+      "If customers find you by searching in your area, start with your Google Business Profile. Make sure the name, address, hours and category are accurate and match what appears on your website.",
+      "Next, make sure your website says clearly where you work and what you offer there. A dedicated page for each main service helps search engines and visitors alike.",
+      "Finally, keep things consistent. Mismatched details across listings create confusion for both people and search engines, so a small audit often pays off."
+    ]
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "name": "Client or business name",
+  "industry": "Industry",
+  "category": "Website Design",
+  "description": "What the project was and what you built. Separate paragraphs with a blank line.",
+  "services": [
+    "Service delivered",
+    "Another service delivered"
+  ],
+  "image": "featured.jpg",
+  "gallery": [
+    "gallery-1.jpg",
+    "gallery-2.jpg"
+  ],
+  "url": "https://client-site.com",
+  "status": "completed",
+  "featured": false,
+  "placeholder": false,
+  "draft": false,
+  "date": "2026-12",
+  "objectives": [
+    "Optional: what the project set out to achieve"
+  ],
+  "technologies": [
+    "Optional: tools or platforms used"
+  ]
+}

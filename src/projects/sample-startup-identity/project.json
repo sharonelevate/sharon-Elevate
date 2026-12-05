@@ -1,0 +1,26 @@
+{
+  "name": "Sample Brand E",
+  "industry": "Technology",
+  "category": "Branding",
+  "description": "Placeholder project. Visual direction and a launch website for an early-stage startup. Replace this text with a short description of the real project: the client's need and what you built.",
+  "services": [
+    "Brand identity",
+    "Launch website"
+  ],
+  "image": "",
+  "gallery": [],
+  "url": "",
+  "status": "completed",
+  "featured": false,
+  "placeholder": true,
+  "draft": false,
+  "date": "2026-12",
+  "objectives": [
+    "Replace this text with the real project objectives."
+  ],
+  "technologies": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ]
+}

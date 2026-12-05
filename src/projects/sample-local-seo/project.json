@@ -1,0 +1,24 @@
+{
+  "name": "Sample Brand D",
+  "industry": "Local Business",
+  "category": "SEO",
+  "description": "Placeholder project. Business profile setup and on-page improvements for local discovery. Replace this text with a short description of the real project: the client's need and what you built.",
+  "services": [
+    "Google Business Profile setup",
+    "On-page SEO"
+  ],
+  "image": "",
+  "gallery": [],
+  "url": "",
+  "status": "completed",
+  "featured": false,
+  "placeholder": true,
+  "draft": false,
+  "date": "2026-12",
+  "objectives": [
+    "Replace this text with the real project objectives."
+  ],
+  "technologies": [
+    "Google Business Profile"
+  ]
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "website-design-development",
+    "icon": "layout",
+    "title": "Website Design & Development",
+    "short": "Beautiful, responsive, and strategically structured websites designed to communicate your brand, engage visitors, and support business growth.",
+    "items": ["Business Website Design", "Wix Website Design", "Website Redesign", "Custom Website Development", "E-commerce Development"],
+    "intro": "Your website is usually the first real conversation a customer has with your business. We design and build sites that explain what you do clearly, look the part, and make the next step obvious.",
+    "problems": ["A site that looks dated or doesn't reflect the quality of your work", "Visitors who land but don't know where to go next", "A layout that breaks or feels slow on phones", "Content that is hard to update without a developer"],
+    "benefits": ["A clear structure built around your goals and audience", "Responsive layouts that work on every screen", "A site you can manage and grow after launch", "Foundations that support search visibility"],
+    "approach": ["Map the pages and content around what visitors need to decide", "Design the look and feel, then review it with you", "Build, test across devices, and refine", "Launch and hand over with guidance"],
+    "cta": "Discuss Your Project"
+  },
+  {
+    "slug": "ai-powered-digital-solutions",
+    "icon": "spark",
+    "title": "AI-Powered Digital Solutions",
+    "short": "We leverage modern AI technologies and intelligent development workflows to create efficient, innovative, and future-ready digital experiences.",
+    "items": ["AI-Assisted Website Development", "AI-Powered Business Experiences", "Digital Workflow Solutions", "Website Prototyping"],
+    "intro": "We use modern AI tools where they genuinely help: faster prototyping, smarter content structure, and more efficient workflows. People stay in charge of the decisions, the quality bar and the craft.",
+    "problems": ["Slow turnaround from idea to something you can react to", "Repetitive digital tasks that eat into your team's time", "Uncertainty about where AI is useful for your business and where it isn't"],
+    "benefits": ["Quicker prototypes to test ideas early", "Practical, realistic use of AI inside your digital experience", "Workflows that save effort without lowering quality"],
+    "approach": ["Identify where AI adds value and where it doesn't", "Prototype quickly and review with you", "Refine by hand to production quality", "Document how it works so you can rely on it"],
+    "cta": "Request a Quote"
+  },
+  {
+    "slug": "seo-digital-visibility",
+    "icon": "search",
+    "title": "SEO & Digital Visibility",
+    "short": "Help your business become easier to discover online through strategic search optimization and stronger digital visibility.",
+    "items": ["On-Page SEO", "Technical SEO", "Local SEO", "Google Business Profile Setup", "Online Reputation Support"],
+    "intro": "Being good at what you do doesn't help if nobody can find you. We improve how search engines understand your site and how customers find and trust your business.",
+    "problems": ["A site that isn't showing up for the searches that matter", "Missing or inconsistent business listings", "Technical issues quietly holding pages back", "Little guidance on handling reviews and reputation"],
+    "benefits": ["Clearer, better-structured pages for search", "A tidier technical foundation", "Stronger local presence where relevant", "A practical approach to reviews and listings"],
+    "approach": ["Review the current site and search presence", "Prioritise fixes by impact and effort", "Implement on-page, technical and local improvements", "Report what changed and what to do next"],
+    "cta": "Discuss Your Project"
+  },
+  {
+    "slug": "ecommerce-solutions",
+    "icon": "bag",
+    "title": "E-commerce Solutions",
+    "short": "Create seamless online shopping experiences that make it easier for customers to explore products, make purchases, and connect with your brand.",
+    "items": ["Online Store Development", "Product Page Optimization", "Checkout Integration", "E-commerce Website Redesign", "Conversion Optimization"],
+    "intro": "A good store makes browsing easy and buying effortless. We build and refine online stores so customers can find products, trust the page and complete checkout without friction.",
+    "problems": ["Visitors who browse but rarely buy", "Product pages that don't answer buyers' questions", "A checkout that feels clunky or unclear", "A store that doesn't look like your brand"],
+    "benefits": ["Cleaner product discovery and navigation", "Product pages built to inform and persuade", "A smoother path through checkout", "A store that reflects your brand"],
+    "approach": ["Understand your products, customers and platform", "Design the shopping journey end to end", "Build and connect payments and checkout", "Test, launch and refine"],
+    "cta": "Request a Quote"
+  },
+  {
+    "slug": "branding-digital-strategy",
+    "icon": "compass",
+    "title": "Branding & Digital Strategy",
+    "short": "Build a consistent and memorable digital identity through thoughtful creative direction, visual communication, and strategic planning.",
+    "items": ["Brand Identity Development", "Visual Direction", "Digital Strategy", "Website Content Structure", "Conversion Strategy"],
+    "intro": "Strong digital work starts with a clear idea of who you are and who you're talking to. We shape the identity and the plan so every page, post and screen pulls in the same direction.",
+    "problems": ["A brand that feels inconsistent across channels", "No clear plan for what the website should achieve", "Messaging that doesn't speak to the right audience"],
+    "benefits": ["A coherent visual and verbal identity", "A clear plan before design begins", "Content structured around how people decide"],
+    "approach": ["Explore your business, market and audience", "Define direction, tone and priorities", "Translate it into visuals and structure", "Guide how it's applied across your digital presence"],
+    "cta": "Discuss Your Project"
+  }
+]

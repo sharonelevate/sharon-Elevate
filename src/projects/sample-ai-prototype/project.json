@@ -1,0 +1,24 @@
+{
+  "name": "Sample Brand F",
+  "industry": "Technology",
+  "category": "AI Solutions",
+  "description": "Placeholder project. A rapid prototype used to test a digital product idea. Replace this text with a short description of the real project: the client's need and what you built.",
+  "services": [
+    "Prototyping",
+    "Workflow design"
+  ],
+  "image": "",
+  "gallery": [],
+  "url": "",
+  "status": "completed",
+  "featured": false,
+  "placeholder": true,
+  "draft": false,
+  "date": "2026-12",
+  "objectives": [
+    "Replace this text with the real project objectives."
+  ],
+  "technologies": [
+    "AI-assisted tooling"
+  ]
+}
